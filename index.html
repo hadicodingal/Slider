@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .slide {
+            display: none;
+        }
+
+        .slide:first-child {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My favourite places</h1>
+    <div class="slider">
+        <img src="https://api.time.com/wp-content/uploads/2023/03/Worlds-Greatest-Places-Barcelona-Spain.jpg" alt=""
+            class="slide" height="300" width="300">
+        <img src="https://brunovilletelle.com/wp-content/uploads/brunovilletelle-com/sites/818/madrid-07.jpg" alt=""
+            class="slide" height="300" width="300">
+        <img src="https://www.urlaubstracker.de/wp-content/uploads/2019/04/dubai_skyline_sunset.jpg" alt=""
+            class="slide" height="300" width="300">
+        <script>
+            var index = 0;
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("slide");
+
+                for (i = 0; i < x.length; i++) {
+                    ``
+                    x[i].style.display = "none";
+                }
+
+                index++;
+                if (index > x.length) {
+                    index = 1;
+                }
+
+                x[index - 1].style.display = "block";
+
+                setTimeout(carousel, 2000);
+            }
+            carousel();
+        </script>
+
+
+
+    </div>
+</body>
+
+</html>
